@@ -1,6 +1,6 @@
 # TOC
 [RoundImageWithBorder](#roundimagewithborder)  
-[IconWithBackground](#iconwithbackground)  
+[IconWithBackground](#iconwithbackground-round)  
 [RoundButton](#roundbutton)  
 [RoundTextButton](#roundtextbutton)  
 [RoundText](#roundtext)  
